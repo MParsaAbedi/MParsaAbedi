@@ -32,6 +32,5 @@ I study Computer Engineering at the University of Tehran. My projects span artif
 | Project | Focus |
 | --- | --- |
 | [Operating System Architecture Simulator](https://github.com/MParsaAbedi/os-architecture-simulator) | One file-copy workload across three C++17 operating system models |
-| [SimpleLang Compiler](https://github.com/MParsaAbedi/simplelang-compiler) | Grammar, abstract syntax trees, name analysis and JVM assembly |
 | [UTrello Calendar and Task Planner](https://github.com/MParsaAbedi/utrello-calendar) | C++20 domain modeling and browser-based scheduling |
 | [Command-Line Messenger](https://github.com/MParsaAbedi/c-command-line-messenger) | Command dispatch, linked lists and memory management in C |
